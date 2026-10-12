@@ -30,3 +30,23 @@ desktop.ini
 # 実行時キャッシュ
 __pycache__/
 *.py[cod]
+
+# 公開対象外（ローカルには保管）
+/homepage_Design_instruction/
+/downloads/kojiPDF_Portable_2.1.0.zip
+/downloads/kojiPDF_Portable_2.4.0.zip
+/downloads/kojiPDF_Setup_2.1.0.msi
+/downloads/kojiPDF_Setup_2.4.0.msi
+/images/developer-magic-bubble.png
+/images/folder-files-to-bookmarked-pdf.png
+/images/koji-dataquery-gpkg-cleanup.svg
+/images/kojipdf-home-hero-big-picture-ja.png
+/images/kojipdf-home-hero-big-picture.png
+/images/v150GUI.jpg
+/images/v200GUI.png
+/images/v200GUI_process.png
+/images/virustotal-kojiPDF-2.1.0.png
+/images/virustotal-koji_GeoTools-1.0.0.png
+/kojiPDFviewer.html
+/kojipdf-concept.html
+/images/kojiPDFviewer.ico
